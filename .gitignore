@@ -1,0 +1,10 @@
+# The script keeps its totals, reports, logs and settings in this same folder.
+# They hold project names, file names and session titles, so nothing gets into
+# the repository unless it is listed here.
+/*
+!/.gitignore
+!/README.md
+!/usage_audit.py
+!/tests/
+/tests/*
+!/tests/test_usage_audit.py
